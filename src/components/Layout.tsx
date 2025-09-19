@@ -8,10 +8,12 @@ interface LayoutProps {
 
 export default function Layout({ children }: { children: React.ReactNode }) {
   return (
-    <div className="dark bg-background text-gray-100 min-h-screen">
-      <Header />
-      <Sidebar />
-      <main className="ml-64 mt-20 px-10 py-8">{children}</main>
+    <div className="min-h-screen bg-gradient-to-br from-gray-950 via-black to-emerald-900 text-emerald-100 font-mono">
+        <Header />
+        <Sidebar />
+        <main className="ml-64 mt-20 px-10 py-8 space-y-12 bg-emerald-900/20 backdrop-blur-md rounded-xl shadow-xl">
+            {children}
+        </main>
     </div>
   );
 }
